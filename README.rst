@@ -53,6 +53,7 @@ Viewer0D
 
 * **Kinesis_KPA101**: Position Sensitive Photodetector Kinesis series (KPA101)
 * **TLPMPowermeter**: TLPM dll compatible series (PM101x, PM102x, PM103x, PM100USB, PM16-Series, PM160, PM400, PM100A, PM100D, PM200)
+* **PM100USB**: Thorlabs PM100USB power meter interface using the pymeasure driver over VISA/USBTMC. Does not need the TLPM dll, so it works on Linux (``pip install pymeasure pyvisa-py pyusb`` and a udev rule giving access to USB vendor id 1313).
 
 Viewer1D
 ++++++++

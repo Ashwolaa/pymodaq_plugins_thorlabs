@@ -23,6 +23,7 @@ dependencies = [
     'opencv-python',
     'elliptec',
     'pymodaq_plugins_utils[camera]>=5.0.4',
+    'pymeasure',
 ]
 
 authors = [
